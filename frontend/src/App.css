@@ -1,0 +1,246 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Luxury Theme Styles */
+.lux-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.lux-card {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 1px solid #2d3748;
+  backdrop-filter: blur(10px);
+}
+
+.lux-shadow {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.lux-border {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.lux-gold {
+  color: #fbbf24;
+}
+
+.lux-bg-gold {
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+}
+
+/* Category-specific gradients */
+.category-food {
+  background: linear-gradient(135deg, #f97316 0%, #dc2626 100%);
+}
+
+.category-schools {
+  background: linear-gradient(135deg, #3b82f6 0%, #4f46e5 100%);
+}
+
+.category-healthcare {
+  background: linear-gradient(135deg, #10b981 0%, #14b8a6 100%);
+}
+
+.category-startup {
+  background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
+}
+
+/* Hover effects */
+.hover-scale:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+/* Progress bar animations */
+.progress-animate {
+  transition: width 0.3s ease;
+}
+
+/* Responsive grid adjustments */
+@media (max-width: 768px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Landing Page Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-20px) rotate(180deg);
+    opacity: 0.7;
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Smooth page transitions */
+.page-transition {
+  transition: all 0.3s ease-in-out;
+}
+
+.page-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.page-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.page-exit-active {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+/* Date Picker Custom Styling */
+.react-datepicker {
+  background-color: #1f2937 !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 12px !important;
+  font-family: inherit !important;
+  color: white !important;
+}
+
+.react-datepicker__header {
+  background-color: #374151 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 12px 12px 0 0 !important;
+}
+
+.react-datepicker__current-month {
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.react-datepicker__day-name {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.react-datepicker__day {
+  color: white !important;
+  background-color: transparent !important;
+  border-radius: 8px !important;
+  margin: 2px !important;
+}
+
+.react-datepicker__day:hover {
+  background-color: rgba(251, 191, 36, 0.2) !important;
+  color: white !important;
+}
+
+.react-datepicker__day--selected {
+  background-color: #f59e0b !important;
+  color: #1f2937 !important;
+}
+
+.react-datepicker__day--keyboard-selected {
+  background-color: rgba(251, 191, 36, 0.3) !important;
+  color: white !important;
+}
+
+.react-datepicker__day--disabled {
+  color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.react-datepicker__navigation {
+  color: white !important;
+}
+
+.react-datepicker__navigation:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+}
+
+.react-datepicker__month-container {
+  background-color: #1f2937 !important;
+}
+
+.react-datepicker__year-dropdown,
+.react-datepicker__month-dropdown {
+  background-color: #1f2937 !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 8px !important;
+}
+
+.react-datepicker__year-option,
+.react-datepicker__month-option {
+  color: white !important;
+  background-color: #1f2937 !important;
+}
+
+.react-datepicker__year-option:hover,
+.react-datepicker__month-option:hover {
+  background-color: rgba(251, 191, 36, 0.2) !important;
+}
+
+/* Select Dropdown Custom Styling */
+select option {
+  background-color: #1f2937 !important;
+  color: white !important;
+}
+
+select option:hover {
+  background-color: rgba(251, 191, 36, 0.2) !important;
+}
+
+/* Focus states for better accessibility */
+select:focus,
+.react-datepicker__input-container input:focus {
+  outline: none !important;
+  border-color: #f59e0b !important;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2) !important;
+}
